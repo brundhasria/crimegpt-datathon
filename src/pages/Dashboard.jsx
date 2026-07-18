@@ -113,9 +113,7 @@ export default function Dashboard() {
               marginBottom: 16,
             }}>
               <Shield size={12} color="#3B82F6" />
-              <span style={{ fontSize: 11, color: '#3B82F6', fontWeight: 700, letterSpacing: '0.1em' }}>
-                KANAD S.H.I.E.L.D. CYBERSECURITY HACKATHON 2026
-              </span>
+              
             </div>
 
             <h1 style={{
